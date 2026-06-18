@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" charset="UTF-8" content="width=device-width , initial-scale=1.0" >
+        <title>Html page </title> 
+        <style>
+            table,th,td{
+                border: 2px solid black;
+                border-collapse: collapse;
+                background-color: #cfdcba;
+            }
+            
+            
+            .box{
+                background-color: #993399;
+            }
+            
+        </style>
+
+    </head>
+    <body>
+        <h3>Pre tag </h3>
+        <pre>
+            maine use kabhi bheed mai na dekha 
+            jo rehti kinaaro pe
+            this is used to show things as it is written
+            means used to break lines and all without using 
+            hr or br tag   
+            
+        </pre>
+        <h3>Paragraph with some style attribute</h3>
+        <p style="color:red ; padding:10px ;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align:center ">this is an html page and i am the paragraph element 
+            which shows thing in the same line it means it is an inline element 
+
+        </p>
+
+        <h3>Formatting Elements </h3>
+        <p>Formatting elements were designed to display special types of text:
+
+            <b> - Bold text </b><br>
+            <strong> - Important text</strong><br>
+            <i> - Italic text</i><br>
+            <em> - Emphasized text</em><br>
+            <mark> - Marked text</mark><br>
+            <small> - Smaller text</small><br>
+            <del> - Deleted text</del><br>
+            <ins> - Inserted text</ins><br>
+            <sub> - Subscript text</sub><br>
+            <sup> - Superscript text</sup><br>
+        </p>
+        <!-- THIS IS A COMMENT IN THE HTML DOCUMENT NOTE IT DOWN -->
+
+        <h3>Colors </h3>
+        <div style="background-color: #339022; border:4px solid lightblue; padding : 20px ">
+            <p style="color:white ">for background color we use background color: style 
+                and for text we simply use color style 
+            </p>
+        </div>
+        <h3>HTML links - hyperLinks</h3>
+        <div>
+            <p>a tag is used to define a link <br> the most important attribute is the href attribute which indicates the links destination . Using text decoration and color we can change it to a normal txt . </p>
+            <a href="https://www.youtube.com"  target="_blank" style="text-decoration: none; ">this is called the link text . click here to visit youtube</a>
+            <p>by default the linked page will be displayed in the current browser window .for this we have target attribute which species where to open the linked document
+        </div>
+        <h4>to use and image as a link </h4>
+        <p> we have to embed an image and on clicking that we will be directed to the linked document </p>
+        <a href="https://www.youtube.com"><img src="tilixia-summer-sat-9706519_1920.jpg" alt="picture"  style="width:200px ; height:200px "></a>
+        
+
+        <h3> Images</h3>
+        <p>we can also use animated images like this </p>
+        
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHYwejd3OTgxaTVubmlsYzZ0NXlwdXgyMW5yMG56ampmNXFkaDBsciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PRBcRvZ8p2eFxGuN5w/giphy.gif" style="height:200px">
+        <p>using float property of we can shift the image either to right or to left </p>
+
+        <h4>Image map</h4>
+        <p>the html map tag defines an image map . An image map is an image with clickable areas . the areas are defined with one or more area tags</p>
+        <div>
+            <img src="tilixia-summer-sat-9706519_1920.jpg" style="height:200px ; width:200px" usemap="#child">
+            <map name="child">
+                <area shape="poly" coords="120,40,180,40,40,120 , 130,110" alt="chilld" href="https://www.youtube.com">
+            </map>
+        </div>
+        <h4>background image</h4>
+        <div  style=" border:2px solid black ;height: 400px; width: 200 px ; background-image: url(pngtree-sunset-view-with-silhouettes-of-mountains-beautiful-golden-rays-of-sun-image_15895271.jpg); background-repeat: no-repeat;
+        background-size: 100%;">
+            <p > to add a background image on an html element , use the html style attribute and the css background image property </p>
+        </div> 
+
+
+        <h3>Tables</h3> 
+        <table >
+            <caption>Lord Aditya records  </caption>
+            <tr>
+                <th>rollno </th>
+                <th colspan="2">name  </th>
+                <th>gccf marks  </th>
+                <th>life skill marks </th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Aditya Jodha</td>
+                <td style="width:30%">Ji</td>
+                <td>78</td>
+                <td>86</td>
+            </tr>
+        </table>
+
+        <h3>List</h3>
+        <ul style="list-style-type:none;">
+            <li>html</li>
+            <li>css</li>
+            <li>javascript</li>
+        </ul>
+        <h4>description list </h4>
+        <dl>
+            <dt>html</dt>
+            <dd>- basic structure of web document</dd>
+            <dt>css</dt>
+            <dd>-used to style web page </dd>
+            <dt>javascript</dt>
+            <dd>-used to make web page more interactive</dd>
+        </dl>
+
+        <h3>Block & Inline</h3>
+        <p>every html element has a default display type . most common is block and inline </p>
+        <p>Block level element always start from new line and the browser automatically addsome space before and after the element
+            <br>
+        block element takes the full space or full width available . p and div are two most common block element
+    
+
+        </p>
+        <p>Inline element do not start from a new line it takes only as much width as neccessary eg span </p>
+        <h3>Div</h3>
+        <div class="box ">
+            <p>it is used as a container which is used to group sections of a web page together </p>
+            <p>if we have to center align a div we basically do margin : auto during styling</p>
+        </div>
+        <div class="box">
+            <p>it is used as a container which is used to group sections of a web page together </p>
+            <p>if we have to center align a div we basically do margin : auto during styling</p>
+            
+        </div>
+        <p> if you have to centar align a div , set margin as auto and give some width </p> 
+        <p> if you have to align two or more div horizontally <br>
+        1) use float : left <br>
+        2) change display from block to inline block  <br>
+        3) display : flex ; <br>
+        4)display : grid ;
+        </p>
+        <h3>
+            Class
+        </h3>
+        <p>class attribute is used to specify a class for an html element . Multilple html element can share the same class. We can style them using .Classname in the style tag .</p>
+        <div >
+            <h3>Buttons </h3>
+            <button>Click me</button>
+            <button disabled>Disabled</button>
+            <p> types of button</p>
+            <button type="button">Normal Button</button>        
+            <button type="submit">it submit the form </button>        
+            <button type="reset">it reset the field values </button>        
+        </div>
+        <div>
+            <h3>Iframe </h3>
+            <p>is used to display a web page within a web page</p>
+            <iframe src="https://www.youtube.com" title="Youtube"></iframe>
+        </div> 
+        <div>
+            <h3>Form</h3>
+            <p>the form element is used to take input from the user.  </p>
+             <form>
+            <label for="name">Username</label>
+            <input type="text" id="name"><br>
+            <label for="password">Password</label>
+            <input id="password"> <br>
+            <input type="submit" value="Submit" >
+           
+            
+
+            </form>
+            <p>different form attributes</p>
+            <p> action - action attribute defines the action to be performed when the form is submitted </p>
+            <p> target - target attribute specifies where to display the response that is received after submitting the form .</p>
+            <form>
+                <label for="year">Select year</label>
+                <select>
+                    <option value="1st year" selected >first</option>
+                    <option value="2nd year">second</option>
+                    <option value="3rd year">third</option>
+                    <option value="4th year">fourth</option>
+                </select>
+                <p>selected attribute select an option defaultly. multiple attribute allows to select multiple option</p>
+            </form>
+            <p>value attribute specifies an initial value for an input field . required means it is necesary to be filled </p>
+        </div>
+    </body>
+
+</html>
+
+
