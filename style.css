@@ -1,0 +1,88 @@
+/*Css selectors are used to find the html elements you want to style
+element selector selects html element based on the element name*/
+h3{
+    text-align:center ; 
+    color:red ; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+/* id selector uses the id attribute of an html element to select a specific element*/
+#pre{
+    text-align:center ; 
+    color:rgb(25, 90, 25) ; 
+}
+/* class selector selects html elements with class="box" */
+.box{
+    text-align:center ; 
+    border:2px solid black ; 
+    background-color: beige;
+    border-radius: 10px; 
+    border-style: dashed;
+  
+}
+/* grouping selector 
+1 Universal Selector 
+2 can apply same style on multiple elements 
+*/
+*{
+    margin:0 ;
+    padding:0 ; 
+    
+
+}
+h3 , p {
+    padding:10px ; 
+
+}
+#bkp{
+    /*background shortcut property color , image , repeat , attachment */
+    background-image: url(https://images.pexels.com/photos/326311/pexels-photo-326311.jpeg); 
+    color:white ; 
+    background-repeat: no-repeat; 
+    background-attachment: scroll;
+}
+div,p{
+    margin:10px 15px 10px 15px ; /* margin is the distance between an elements border and the surrounding element */
+
+}
+/* Margin Collapse is when two margin collapse into a single margin , top and bottom margins of different element are sometimes collapsed into a single margin that is equal to the largest of the two margin
+
+Padding is the space around an elements content , inside of any defined border .
+
+The box sizing property defines how the width and height of an element are calculated , should they include border and padding or not . 
+content - box -> is the default which do not include padding 
+border -box -> includes padding into height and width of an element 
+
+BoxModel - includes - content , padding , border , margin ;
+then width and height if box sixing property is not border box than total width = width+2*padding+2Border+2*margin ; 
+
+***************************
+*/
+/* TEXT FORMATTING */
+p{
+    color:rgb(35, 75, 177) ; 
+    text-align: center; 
+    text-decoration-line:underline;
+    text-decoration-style: double ;
+    text-transform:capitalize ; 
+    
+}
+h3{
+    text-transform: Uppercase ;
+    font-family:Dynapuff , sans-serif ;
+    font-style:italic ; 
+    font-weigth:10px  ; 
+    
+}
+#linkedin{
+    text-decoration: none;
+    color:rgb(31, 128, 238) ; 
+}
+/* CSS display property is an important css property for controlling layout. it specifies whether an html element is treated as a block or inline element
+display property is used to change the default display behavior  of html elements 
+*/ 
+ul{
+    display:none ; 
+   /* it is used to hide or show  html element in javascript without deleting */
+    
+    
+}
